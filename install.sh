@@ -6,7 +6,7 @@ apt update -y && apt upgrade -y
 apt install -y curl wget jq ufw htop net-tools bmon nload iftop
 
 echo "=== Installing Anyone Relay ==="
-wget https://raw.githubusercontent.com/anyone-protocol/relay/main/install.sh -O /tmp/anyone_install.sh
+wget https://raw.githubusercontent.com/anyone-protocol/anon-install/refs/heads/main/install.sh -O /tmp/anyone_install.sh
 chmod +x /tmp/anyone_install.sh
 bash /tmp/anyone_install.sh
 
